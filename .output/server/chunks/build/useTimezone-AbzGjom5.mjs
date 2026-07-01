@@ -1,0 +1,90 @@
+import dayjs from 'dayjs';
+import utc from 'dayjs/plugin/utc.js';
+import timezone from 'dayjs/plugin/timezone.js';
+import relativeTime from 'dayjs/plugin/relativeTime.js';
+
+dayjs.extend(utc);
+dayjs.extend(timezone);
+dayjs.extend(relativeTime);
+function setDayjsLocale(lang) {
+  dayjs.locale(lang === "ar" ? "ar" : "en");
+}
+function useTimezone() {
+  const EGYPT_TZ = "Africa/Cairo";
+  function getUserTimezone() {
+    return Intl.DateTimeFormat().resolvedOptions().timeZone;
+  }
+  function formatInTimezone(utcIso, tz, format = "MMM D, YYYY \u2022 h:mm A") {
+    return dayjs.utc(utcIso).tz(tz).format(format);
+  }
+  function formatUserTime(utcIso, format) {
+    return formatInTimezone(utcIso, getUserTimezone(), format);
+  }
+  function formatEgyptTime(utcIso, format) {
+    return formatInTimezone(utcIso, EGYPT_TZ, format);
+  }
+  function getUserOffset() {
+    const tz = getUserTimezone();
+    const offset = dayjs().tz(tz).utcOffset();
+    const hours = Math.floor(Math.abs(offset) / 60);
+    const mins = Math.abs(offset) % 60;
+    const sign = offset >= 0 ? "+" : "-";
+    return `UTC${sign}${String(hours).padStart(2, "0")}:${String(mins).padStart(2, "0")}`;
+  }
+  function getEgyptOffset() {
+    const offset = dayjs().tz(EGYPT_TZ).utcOffset();
+    const hours = Math.floor(Math.abs(offset) / 60);
+    const mins = Math.abs(offset) % 60;
+    const sign = offset >= 0 ? "+" : "-";
+    return `UTC${sign}${String(hours).padStart(2, "0")}:${String(mins).padStart(2, "0")}`;
+  }
+  function getCountdown(utcIso) {
+    const target = dayjs.utc(utcIso);
+    const now = dayjs.utc();
+    const diff = target.diff(now);
+    if (diff <= 0) return "";
+    const days = Math.floor(diff / (1e3 * 60 * 60 * 24));
+    const hours = Math.floor(diff % (1e3 * 60 * 60 * 24) / (1e3 * 60 * 60));
+    const minutes = Math.floor(diff % (1e3 * 60 * 60) / (1e3 * 60));
+    if (days > 0) return `${days}d ${hours}h ${minutes}m`;
+    return `${hours}h ${minutes}m`;
+  }
+  function getCountdownParts(utcIso) {
+    const target = dayjs.utc(utcIso);
+    const now = dayjs.utc();
+    const diff = target.diff(now);
+    if (diff <= 0) return { days: 0, hours: 0, minutes: 0, seconds: 0, expired: true };
+    const totalSeconds = Math.floor(diff / 1e3);
+    return {
+      days: Math.floor(totalSeconds / 86400),
+      hours: Math.floor(totalSeconds % 86400 / 3600),
+      minutes: Math.floor(totalSeconds % 3600 / 60),
+      seconds: totalSeconds % 60,
+      expired: false
+    };
+  }
+  function isToday(utcIso) {
+    const today = dayjs.utc().format("YYYY-MM-DD");
+    return dayjs.utc(utcIso).format("YYYY-MM-DD") === today;
+  }
+  function formatDate(utcIso, format = "MMM D, YYYY") {
+    return dayjs.utc(utcIso).format(format);
+  }
+  return {
+    getUserTimezone,
+    formatInTimezone,
+    formatUserTime,
+    formatEgyptTime,
+    getUserOffset,
+    getEgyptOffset,
+    getCountdown,
+    getCountdownParts,
+    isToday,
+    formatDate,
+    EGYPT_TZ,
+    setDayjsLocale
+  };
+}
+
+export { useTimezone as u };
+//# sourceMappingURL=useTimezone-AbzGjom5.mjs.map

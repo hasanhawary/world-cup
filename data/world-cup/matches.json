@@ -1,0 +1,194 @@
+[
+  {
+    "id": "M1", "homeTeamCode": "ARG", "awayTeamCode": "EGY", "group": "A", "stage": "group", "stadiumId": "S1", "kickoffAtUtc": "2026-06-11T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": "https://www.fifa.com/tournaments/mens/worldcup/2026"
+  },
+  {
+    "id": "M2", "homeTeamCode": "KSA", "awayTeamCode": "CRO", "group": "A", "stage": "group", "stadiumId": "S2", "kickoffAtUtc": "2026-06-11T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": "https://www.fifa.com/tournaments/mens/worldcup/2026"
+  },
+  {
+    "id": "M3", "homeTeamCode": "ARG", "awayTeamCode": "KSA", "group": "A", "stage": "group", "stadiumId": "S3", "kickoffAtUtc": "2026-06-16T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M4", "homeTeamCode": "EGY", "awayTeamCode": "CRO", "group": "A", "stage": "group", "stadiumId": "S4", "kickoffAtUtc": "2026-06-16T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M5", "homeTeamCode": "ARG", "awayTeamCode": "CRO", "group": "A", "stage": "group", "stadiumId": "S5", "kickoffAtUtc": "2026-06-21T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M6", "homeTeamCode": "EGY", "awayTeamCode": "KSA", "group": "A", "stage": "group", "stadiumId": "S6", "kickoffAtUtc": "2026-06-21T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M7", "homeTeamCode": "BRA", "awayTeamCode": "POR", "group": "B", "stage": "group", "stadiumId": "S7", "kickoffAtUtc": "2026-06-12T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M8", "homeTeamCode": "MAR", "awayTeamCode": "JPN", "group": "B", "stage": "group", "stadiumId": "S8", "kickoffAtUtc": "2026-06-12T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M9", "homeTeamCode": "BRA", "awayTeamCode": "MAR", "group": "B", "stage": "group", "stadiumId": "S1", "kickoffAtUtc": "2026-06-17T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M10", "homeTeamCode": "POR", "awayTeamCode": "JPN", "group": "B", "stage": "group", "stadiumId": "S2", "kickoffAtUtc": "2026-06-17T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M11", "homeTeamCode": "BRA", "awayTeamCode": "JPN", "group": "B", "stage": "group", "stadiumId": "S3", "kickoffAtUtc": "2026-06-22T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M12", "homeTeamCode": "POR", "awayTeamCode": "MAR", "group": "B", "stage": "group", "stadiumId": "S4", "kickoffAtUtc": "2026-06-22T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M13", "homeTeamCode": "FRA", "awayTeamCode": "ENG", "group": "C", "stage": "group", "stadiumId": "S5", "kickoffAtUtc": "2026-06-13T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M14", "homeTeamCode": "TUN", "awayTeamCode": "USA", "group": "C", "stage": "group", "stadiumId": "S6", "kickoffAtUtc": "2026-06-13T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M15", "homeTeamCode": "FRA", "awayTeamCode": "TUN", "group": "C", "stage": "group", "stadiumId": "S7", "kickoffAtUtc": "2026-06-18T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M16", "homeTeamCode": "ENG", "awayTeamCode": "USA", "group": "C", "stage": "group", "stadiumId": "S8", "kickoffAtUtc": "2026-06-18T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M17", "homeTeamCode": "FRA", "awayTeamCode": "USA", "group": "C", "stage": "group", "stadiumId": "S1", "kickoffAtUtc": "2026-06-23T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M18", "homeTeamCode": "ENG", "awayTeamCode": "TUN", "group": "C", "stage": "group", "stadiumId": "S2", "kickoffAtUtc": "2026-06-23T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M19", "homeTeamCode": "GER", "awayTeamCode": "ESP", "group": "D", "stage": "group", "stadiumId": "S3", "kickoffAtUtc": "2026-06-14T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M20", "homeTeamCode": "ALG", "awayTeamCode": "AUS", "group": "D", "stage": "group", "stadiumId": "S4", "kickoffAtUtc": "2026-06-14T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M21", "homeTeamCode": "GER", "awayTeamCode": "ALG", "group": "D", "stage": "group", "stadiumId": "S5", "kickoffAtUtc": "2026-06-19T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M22", "homeTeamCode": "ESP", "awayTeamCode": "AUS", "group": "D", "stage": "group", "stadiumId": "S6", "kickoffAtUtc": "2026-06-19T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M23", "homeTeamCode": "GER", "awayTeamCode": "AUS", "group": "D", "stage": "group", "stadiumId": "S7", "kickoffAtUtc": "2026-06-24T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M24", "homeTeamCode": "ESP", "awayTeamCode": "ALG", "group": "D", "stage": "group", "stadiumId": "S8", "kickoffAtUtc": "2026-06-24T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M25", "homeTeamCode": "NED", "awayTeamCode": "BEL", "group": "E", "stage": "group", "stadiumId": "S1", "kickoffAtUtc": "2026-06-12T13:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M26", "homeTeamCode": "IRQ", "awayTeamCode": "CMR", "group": "E", "stage": "group", "stadiumId": "S2", "kickoffAtUtc": "2026-06-12T10:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M27", "homeTeamCode": "NED", "awayTeamCode": "IRQ", "group": "E", "stage": "group", "stadiumId": "S3", "kickoffAtUtc": "2026-06-17T13:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M28", "homeTeamCode": "BEL", "awayTeamCode": "CMR", "group": "E", "stage": "group", "stadiumId": "S4", "kickoffAtUtc": "2026-06-17T10:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M29", "homeTeamCode": "NED", "awayTeamCode": "CMR", "group": "E", "stage": "group", "stadiumId": "S5", "kickoffAtUtc": "2026-06-22T13:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M30", "homeTeamCode": "BEL", "awayTeamCode": "IRQ", "group": "E", "stage": "group", "stadiumId": "S6", "kickoffAtUtc": "2026-06-22T10:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M31", "homeTeamCode": "ITA", "awayTeamCode": "URU", "group": "F", "stage": "group", "stadiumId": "S7", "kickoffAtUtc": "2026-06-13T13:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M32", "homeTeamCode": "QAT", "awayTeamCode": "DEN", "group": "F", "stage": "group", "stadiumId": "S8", "kickoffAtUtc": "2026-06-13T10:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M33", "homeTeamCode": "ITA", "awayTeamCode": "QAT", "group": "F", "stage": "group", "stadiumId": "S1", "kickoffAtUtc": "2026-06-18T13:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M34", "homeTeamCode": "URU", "awayTeamCode": "DEN", "group": "F", "stage": "group", "stadiumId": "S2", "kickoffAtUtc": "2026-06-18T10:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M35", "homeTeamCode": "ITA", "awayTeamCode": "DEN", "group": "F", "stage": "group", "stadiumId": "S3", "kickoffAtUtc": "2026-06-23T13:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M36", "homeTeamCode": "URU", "awayTeamCode": "QAT", "group": "F", "stage": "group", "stadiumId": "S4", "kickoffAtUtc": "2026-06-23T10:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M37", "homeTeamCode": "SUI", "awayTeamCode": "MEX", "group": "G", "stage": "group", "stadiumId": "S5", "kickoffAtUtc": "2026-06-14T13:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M38", "homeTeamCode": "UAE", "awayTeamCode": "SEN", "group": "G", "stage": "group", "stadiumId": "S6", "kickoffAtUtc": "2026-06-14T10:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M39", "homeTeamCode": "SUI", "awayTeamCode": "UAE", "group": "G", "stage": "group", "stadiumId": "S7", "kickoffAtUtc": "2026-06-19T13:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M40", "homeTeamCode": "MEX", "awayTeamCode": "SEN", "group": "G", "stage": "group", "stadiumId": "S8", "kickoffAtUtc": "2026-06-19T10:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M41", "homeTeamCode": "SUI", "awayTeamCode": "SEN", "group": "G", "stage": "group", "stadiumId": "S1", "kickoffAtUtc": "2026-06-24T13:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M42", "homeTeamCode": "MEX", "awayTeamCode": "UAE", "group": "G", "stage": "group", "stadiumId": "S2", "kickoffAtUtc": "2026-06-24T10:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M43", "homeTeamCode": "COL", "awayTeamCode": "SRB", "group": "H", "stage": "group", "stadiumId": "S3", "kickoffAtUtc": "2026-06-15T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M44", "homeTeamCode": "SYR", "awayTeamCode": "KOR", "group": "H", "stage": "group", "stadiumId": "S4", "kickoffAtUtc": "2026-06-15T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M45", "homeTeamCode": "COL", "awayTeamCode": "SYR", "group": "H", "stage": "group", "stadiumId": "S5", "kickoffAtUtc": "2026-06-20T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M46", "homeTeamCode": "SRB", "awayTeamCode": "KOR", "group": "H", "stage": "group", "stadiumId": "S6", "kickoffAtUtc": "2026-06-20T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M47", "homeTeamCode": "COL", "awayTeamCode": "KOR", "group": "H", "stage": "group", "stadiumId": "S7", "kickoffAtUtc": "2026-06-25T19:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  },
+  {
+    "id": "M48", "homeTeamCode": "SRB", "awayTeamCode": "SYR", "group": "H", "stage": "group", "stadiumId": "S8", "kickoffAtUtc": "2026-06-25T16:00:00Z",
+    "status": "upcoming", "homeScore": null, "awayScore": null, "winnerTeamCode": null, "officialMatchUrl": null
+  }
+]

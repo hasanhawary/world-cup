@@ -1,0 +1,27 @@
+const interopDefault = r => r.default || r || []
+export default {
+  "node_modules/nuxt/dist/app/entry.js": () => import('./_nuxt/entry-styles.VhiJMjwo.mjs').then(interopDefault),
+  "node_modules/nuxt/dist/app/components/error-404.vue": () => import('./_nuxt/error-404-styles.CiJjK6WX.mjs').then(interopDefault),
+  "node_modules/nuxt/dist/app/components/error-500.vue": () => import('./_nuxt/error-500-styles.ulHNpcF1.mjs').then(interopDefault),
+  "pages/bracket.vue": () => import('./_nuxt/bracket-styles.DmfDG5lu.mjs').then(interopDefault),
+  "pages/groups.vue": () => import('./_nuxt/groups-styles.Da2WfVo0.mjs').then(interopDefault),
+  "pages/index.vue": () => import('./_nuxt/index-styles.qXdO_B7A.mjs').then(interopDefault),
+  "pages/egypt-road.vue": () => import('./_nuxt/egypt-road-styles.Bw_yWP6s.mjs').then(interopDefault),
+  "components/matches/LiveMatchHero.vue": () => import('./_nuxt/LiveMatchHero-styles.BruI2gTL.mjs').then(interopDefault),
+  "components/egypt/QualificationStatus.vue": () => import('./_nuxt/QualificationStatus-styles.BgA2yG5W.mjs').then(interopDefault),
+  "pages/matches/[id].vue": () => import('./_nuxt/_id_-styles.BvfF-kGf.mjs').then(interopDefault),
+  "pages/favorites.vue": () => import('./_nuxt/favorites-styles.e5IdauPL.mjs').then(interopDefault),
+  "pages/map.vue": () => import('./_nuxt/map-styles.B8MjSd1U.mjs').then(interopDefault),
+  "components/ShareButton.vue": () => import('./_nuxt/ShareButton-styles.DRkupOb1.mjs').then(interopDefault),
+  "pages/matches/index.vue": () => import('./_nuxt/index-styles.CfD0iCgX.mjs').then(interopDefault),
+  "components/EmptyState.vue": () => import('./_nuxt/EmptyState-styles.uyBB8t0g.mjs').then(interopDefault),
+  "components/common/DataFreshness.vue": () => import('./_nuxt/DataFreshness-styles.DqPL4xro.mjs').then(interopDefault),
+  "components/matches/MatchRow.vue": () => import('./_nuxt/MatchRow-styles.DFLMt5Mh.mjs').then(interopDefault),
+  "components/matches/MatchTimeline.vue": () => import('./_nuxt/MatchTimeline-styles.DLhGlHmd.mjs').then(interopDefault),
+  "components/FavoriteCountrySelector.vue": () => import('./_nuxt/FavoriteCountrySelector-styles.BvPVIVnc.mjs').then(interopDefault),
+  "components/common/FavoriteButton.vue": () => import('./_nuxt/FavoriteButton-styles.yjA5zqVl.mjs').then(interopDefault),
+  "layouts/default.vue": () => import('./_nuxt/default-styles.DpXrH-EQ.mjs').then(interopDefault),
+  "components/DebugPanel.vue": () => import('./_nuxt/default-styles.DpXrH-EQ.mjs').then(interopDefault),
+  "components/matches/MatchStatusBadge.vue": () => import('./_nuxt/MatchStatusBadge-styles.BZOauLRr.mjs').then(interopDefault),
+  "components/ToastNotification.vue": () => import('./_nuxt/ToastNotification-styles.P6NYnK3g.mjs').then(interopDefault)
+}

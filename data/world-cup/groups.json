@@ -1,0 +1,10 @@
+[
+  { "id": "A", "name": "Group A", "teams": ["ARG", "EGY", "KSA", "CRO"] },
+  { "id": "B", "name": "Group B", "teams": ["BRA", "POR", "MAR", "JPN"] },
+  { "id": "C", "name": "Group C", "teams": ["FRA", "ENG", "TUN", "USA"] },
+  { "id": "D", "name": "Group D", "teams": ["GER", "ESP", "ALG", "AUS"] },
+  { "id": "E", "name": "Group E", "teams": ["NED", "BEL", "IRQ", "CMR"] },
+  { "id": "F", "name": "Group F", "teams": ["ITA", "URU", "QAT", "DEN"] },
+  { "id": "G", "name": "Group G", "teams": ["SUI", "MEX", "UAE", "SEN"] },
+  { "id": "H", "name": "Group H", "teams": ["COL", "SRB", "SYR", "KOR"] }
+]

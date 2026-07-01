@@ -1,0 +1,9 @@
+[
+  { "id": "SL1", "matchId": "M1", "countryCode": "EGY", "platformName": "TOD", "url": "https://tod.tv", "isOfficial": true, "availableFrom": "2026-06-11T18:00:00Z", "availableTo": "2026-06-11T21:00:00Z" },
+  { "id": "SL2", "matchId": "M1", "countryCode": "ALL", "platformName": "beIN Sports", "url": "https://www.beinsports.com", "isOfficial": true, "availableFrom": null, "availableTo": null },
+  { "id": "SL3", "matchId": "M1", "countryCode": "ALL", "platformName": "FIFA Official", "url": "https://www.fifa.com/tournaments/mens/worldcup/2026", "isOfficial": true, "availableFrom": null, "availableTo": null },
+  { "id": "SL4", "matchId": "M4", "countryCode": "EGY", "platformName": "TOD", "url": "https://tod.tv", "isOfficial": true, "availableFrom": "2026-06-16T15:00:00Z", "availableTo": "2026-06-16T18:00:00Z" },
+  { "id": "SL5", "matchId": "M4", "countryCode": "ALL", "platformName": "beIN Sports", "url": "https://www.beinsports.com", "isOfficial": true, "availableFrom": null, "availableTo": null },
+  { "id": "SL6", "matchId": "M6", "countryCode": "EGY", "platformName": "TOD", "url": "https://tod.tv", "isOfficial": true, "availableFrom": "2026-06-21T15:00:00Z", "availableTo": "2026-06-21T18:00:00Z" },
+  { "id": "SL7", "matchId": "M4", "countryCode": "ALL", "platformName": "FIFA Official", "url": "https://www.fifa.com/tournaments/mens/worldcup/2026", "isOfficial": true, "availableFrom": null, "availableTo": null }
+]
