@@ -15,7 +15,7 @@
     "@vue/server-renderer": "3.5.38",
     "@vue/shared": "3.5.38",
     "dayjs": "1.11.21",
-    "devalue": "5.8.1",
+    "devalue": "5.9.1",
     "entities": "7.0.1",
     "estree-walker": "2.0.2",
     "hookable": "6.1.1",
